@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品详情页</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #222;
+            background: #fff;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: grid;
+            grid-template-columns: 62% 35%;
+            gap: 3%;
+        }
+        /* 左侧图片区 */
+        .image-gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+        .image-gallery img {
+            width: 100%;
+            height: 800px;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* 右侧信息固定 */
+        .product-info {
+            position: sticky;
+            top: 40px;
+            align-self: start;
+        }
+        .product-info h1 {
+            font-size: 28px;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+        .price {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 32px;
+        }
+        .section {
+            margin-bottom: 28px;
+        }
+        .section h3 {
+            margin-bottom: 8px;
+            font-size: 18px;
+            font-weight: 500;
+        }
+        .section p,
+        .section ul {
+            font-size: 15px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .section ul li {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- 左侧：滚动大图 -->
+    <div class="image-gallery">
+        <img src="./image/baise.png" alt="产品图片1">
+        <img src="https://ir.ozone.ru/s3/multimedia-1-0/wc1000/7599592440.jpg" alt="产品图片2">
+        <img src="https://ir.ozone.ru/s3/multimedia-1-6/wc1000/7599592518.jpg" alt="产品图片3">
+        <img src="https://ir.ozone.ru/s3/multimedia-1-l/wc1000/7599592461.jpg" alt="产品图片4">
+    </div>
+
+    <!-- 右侧：固定信息 -->
+    <div class="product-info">
+        <h1>厨房电子秤 5kg-0.1g</h1>
+        <div class="price">¥ 299</div>
+
+        <div class="section">
+            <h3>材质</h3>
+            <p>不锈钢 + ABS</p>
+        </div>
+
+        <div class="section">
+            <h3>亮点</h3>
+            <ul>
+                <li>精准称重，0.1g 起称</li>
+                <li>USB 充电 + 电池双供电</li>
+                <li>多单位切换</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>理念</h3>
+            <p>简约设计，专注实用，提升生活品质。</p>
+        </div>
+
+        <div class="section">
+            <h3>包装内容</h3>
+            <ul>
+                <li>电子秤 x 1</li>
+                <li>Type-C 充电线 x 1</li>
+                <li>螺丝刀 x 1</li>
+                <li>说明书 x 1</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
